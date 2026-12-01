@@ -1,6 +1,6 @@
-<!-- DRAFT, not posted. A comment for sveltejs/kit#9569 (an issue already covers this, so no new one). Posting it is the human's. Replace <REPRO_URL> once the repo is public. -->
+<!-- DRAFT, not posted. A comment for sveltejs/kit#9569 (an issue already covers this, so no new one). Posting it is the human's. -->
 
-This still happens on SvelteKit 3 (3.4.1) for **imported** assets, with `paths.relative` at its default `true`. Minimal reproduction: <REPRO_URL>
+This still happens on SvelteKit 3 (3.4.1) for **imported** assets, with `paths.relative` at its default `true`. Minimal reproduction: https://github.com/wighawag/sveltekit-relative-imported-assets
 
 In a prerendered page two levels deep, SvelteKit's own links are relative (`../../_app/immutable/entry/start...`, `base: new URL("../..", location)`), and so is `asset('/favicon.svg')` (`../../favicon.svg`), but an imported file is root-absolute:
 
