@@ -2,6 +2,7 @@
 	"name": "sveltekit-relative-imported-assets",
 	"private": true,
 	"version": "0.0.0",
+	"license": "MIT",
 	"type": "module",
 	"imports": {
 		"#lib/*": "./src/lib/*"
